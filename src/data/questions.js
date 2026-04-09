@@ -253,3 +253,223 @@ export const quiz003 = [
     }
 
 ];
+
+//========================== Quiz#004 ================================
+export const quiz004 = [
+    {
+        id: 1,
+        question: "What is a dictionary in Python?",
+        options: [
+            "A list of values",
+            "A key and value pair",
+            "A function",
+            "A loop"
+        ],
+        correctAnswer: "A key and value pair"
+    },
+
+    {
+        id: 2,
+        question: "Which one is a dictionary?",
+        options: [
+            '["apple", "banana"]',
+            '{"brand": "Ford"}',
+            '("apple", "banana")',
+            '"apple", "banana"'
+        ],
+        correctAnswer: '{"brand": "Ford"}'
+    },
+
+    {
+        id: 3,
+        question: "What does get() method do?",
+        options: [
+            "Returns key",
+            "Returns value of specified key",
+            "Deletes item",
+            "Adds item"
+        ],
+        correctAnswer: "Returns value of specified key"
+    },
+
+    {
+        id: 4,
+        question: "What does keys() return?",
+        options: [
+            "Values",
+            "Keys",
+            "List",
+            "Dictionary"
+        ],
+        correctAnswer: "Keys"
+    },
+
+    {
+        id: 5,
+        question: "What does values() return?",
+        options: [
+            "Keys",
+            "Values",
+            "Index",
+            "Length"
+        ],
+        correctAnswer: "Values"
+    },
+
+    {
+        id: 6,
+        question: "What does copy() do in dictionary?",
+        options: [
+            "Delete dictionary",
+            "Duplicate dictionary",
+            "Reverse dictionary",
+            "Sort dictionary"
+        ],
+        correctAnswer: "Duplicate dictionary"
+    },
+
+    {
+        id: 7,
+        question: "What does pop() do in dictionary?",
+        options: [
+            "Remove by key",
+            "Remove by value",
+            "Remove all items",
+            "Add item"
+        ],
+        correctAnswer: "Remove by key"
+    },
+
+    {
+        id: 8,
+        question: "What does setdefault() do?",
+        options: [
+            "Deletes key",
+            "Returns value of specified key",
+            "Reverse dictionary",
+            "Clear dictionary"
+        ],
+        correctAnswer: "Returns value of specified key"
+    },
+
+    {
+        id: 9,
+        question: "What will be output?\n\nthisdict = { 'brand': 'Ford' }\nprint(thisdict.get('brand'))",
+        options: [
+            "Ford",
+            "brand",
+            "Error",
+            "1964"
+        ],
+        correctAnswer: "Ford"
+    },
+
+    {
+        id: 10,
+        question: "What will be output?\n\nif(False):\n    print('Tasnuva')\nelse:\n    print('Arif')",
+        options: [
+            "Tasnuva",
+            "Arif",
+            "Error",
+            "None"
+        ],
+        correctAnswer: "Arif"
+    },
+
+    {
+        id: 11,
+        question: "Which is conditional statement?",
+        options: [
+            "for",
+            "while",
+            "if",
+            "print"
+        ],
+        correctAnswer: "if"
+    },
+
+    {
+        id: 12,
+        question: "Which keyword is used for alternative condition?",
+        options: [
+            "elif",
+            "else",
+            "loop",
+            "break"
+        ],
+        correctAnswer: "else"
+    },
+
+    {
+        id: 13,
+        question: "What will be output if num = 5?\n\nnum = 5\nif(num >= 0):\n    print('Positive number')\nelse:\n    print('Negative number')",
+        options: [
+            "Negative number",
+            "Positive number",
+            "Zero",
+            "Error"
+        ],
+        correctAnswer: "Positive number"
+    },
+
+    {
+        id: 14,
+        question: "Which function takes user input?",
+        options: [
+            "print()",
+            "input()",
+            "get()",
+            "value()"
+        ],
+        correctAnswer: "input()"
+    },
+
+    {
+        id: 15,
+        question: "What does int() do?",
+        options: [
+            "Convert to string",
+            "Convert to integer",
+            "Convert to list",
+            "Convert to boolean"
+        ],
+        correctAnswer: "Convert to integer"
+    },
+
+    {
+        id: 16,
+        question: "Which one returns dictionary keys?",
+        options: [
+            "dict.key()",
+            "dict.keys()",
+            "dict.values()",
+            "dict.get()"
+        ],
+        correctAnswer: "dict.keys()"
+    },
+
+    {
+        id: 17,
+        question: "Which one returns dictionary values?",
+        options: [
+            "dict.key()",
+            "dict.keys()",
+            "dict.values()",
+            "dict.get()"
+        ],
+        correctAnswer: "dict.values()"
+    },
+
+    {
+        id: 18,
+        question: "Which removes 'brand' from dictionary?",
+        options: [
+            "thisdict.pop('brand')",
+            "thisdict.remove('brand')",
+            "thisdict.delete('brand')",
+            "thisdict.clear('brand')"
+        ],
+        correctAnswer: "thisdict.pop('brand')"
+    }
+
+];

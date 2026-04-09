@@ -1,5 +1,5 @@
 import { useState } from "react";
-import {quiz003 as questions} from "../data/questions";
+import {quiz004 as questions} from "../data/questions";
 
 export const useQuiz = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
